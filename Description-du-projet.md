@@ -21,7 +21,7 @@ Afin d'organiser au mieux notre travail, nous avons décider de diviser les diff
 3. Déploiement de l'application : `Tout le monde`
 
 Les membres du groupes ont décidés d'organiser régulièrement des réunions afin de faire le point sur le projet.  <br/>
-L'utilisation d'outils tel que 'Trello' , 'Clockify' et 'Github' vont nous permettre de gèrer au mieux le déroulement du projet.
+L'utilisation d'outils tel que ```Trello``` , ```Clockify``` et ```Github``` vont nous permettre de gérer au mieux le déroulement du projet.
 
 
 ##  Solution existante : 
@@ -59,5 +59,5 @@ BeeWare vous permet d'écrire votre application en Python et de la diffuser sur 
 
 1. La feuille d'arbre doit être en bon état
 1. Le fond de la photo doit être neutre
-1. L'arbre doit être enregistré dans la base de donnée
+1. L'arbre doit être enregistré dans la base des données
 
