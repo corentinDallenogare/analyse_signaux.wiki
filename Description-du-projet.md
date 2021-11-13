@@ -1,16 +1,16 @@
 ## 🌿 Introduction 🌿
 
-Nous avons choisis le projet concernant la reconaissance des feuilles d'arbres afin d'éduquer la population entre autre certains membres du groupe (ikram, julie et derwa) ayant peu de connaissances dans la matière. 
+Nous avons choisi le projet concernant la reconnaissance des feuilles d'arbres afin d'enseigner la population entre autre certains membres du groupe ayant peu de connaissances dans la matière. 
 Ce projet propose aux utilisateurs de détecter quel type de feuille est présent devant lui de façon rapide et efficace.
-C'est pourquoi l'idée est de créer une application mobile qui aide les gens à connaître les espèces d'arbres qui les entourent, tout en profitant de la facilitée apportée par les smartphone.
+C'est pourquoi l'idée est de créer une application mobile qui aide les gens à connaître les espèces d'arbres qui les entourent, tout en profitant de la facilitée apportée par les smartphones.
 
 Le but de ce projet est donc de pouvoir : 
 
 1. Prendre en photo une feuille
 1. Analyser cette photo
-1. Obtenir l'identification de cette feuille
+1. Obtenir l'identification de la feuille
 
-Etant donnée la multitude d'espèces d'arbres différentes dans le mode, nous nous focalisons donc sur certaines espèces présentes en Belgique.
+Etant donnée la multitude d'espèces d'arbres différentes dans le mode, nous nous focaliserons sur certaines espèces présentes en Belgique (environ 5 espèces différentes).
 
 ## 🗂 Répartition des tâches : 
 
@@ -26,9 +26,9 @@ L'utilisation d'outils tel que ```Trello``` , ```Clockify``` et ```Github``` von
 
 ##  Solution existante : 
 
-🌱 **Pl@ntNet** est une application permettant de collecter, d'annoter et de retrouver des images pour faciliter l'identification des plantes. Il reconnaît des milliers de plantes sauvages de différents continents, ainsi que des plantes ornementales et cultivées.
+🌱 **Pl@ntNet** est une application permettant de collecter, d'annoter des images pour faciliter l'identification des plantes. Il reconnaît des milliers de plantes sauvages de différents continents, ainsi que des plantes ornementales et cultivées.
 
-🌱 **PlantSnap** est une application basée sur la technologie de machine learning et l'intelligence artificielle pour aider à identifier les espèces de plantes et de champignons. 
+🌱 **PlantSnap** est une application basée sur la technologie du machine learning et de l'intelligence artificielle pour aider à identifier les espèces de plantes et de champignons. 
 
 ```
 Il peut reconnaître la plupart des plantes et des arbres connus, et même enregistrer les favoris de l'utilisateur.
@@ -46,13 +46,13 @@ BeeWare vous permet d'écrire votre application en Python et de la diffuser sur 
 
 ## 🧐 Pistes éventuelles d'amélioration : 
 
-1. Ajout de familles d'arbres via l'application
+1. Ajout de nouvelles feuilles d'arbres (pas encore enregistrés) via l'application
 
 ## ℹ️ Limites éventuelles du projet
 
-1. Les arbres perdent leurs feuilles
+1. Les arbres perdent leurs feuilles, la météo fait que l'état des feuilles est dégradé
 1. Le projet se déroule sur un laps de temps restreint
-1. Non conaissance de la réalisation d'une application mobile
+1. Non connaissance de la réalisation d'une application mobile
 1. Difficulté de s'organiser à cause des autres projets 
 
 ## ❌ Contraintes pour l'utilisateur
